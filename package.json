@@ -1,0 +1,12 @@
+﻿{
+  "name": "codenebula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development orchestrator for CodeNebula",
+  "scripts": {
+    "dev": "concurrently --kill-others --names API,UI --prefix-colors cyan,magenta \"python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000 --reload\" \"npm --prefix frontend run dev -- --host 127.0.0.1 --strictPort --open\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
